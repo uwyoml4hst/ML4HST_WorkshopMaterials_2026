@@ -1,0 +1,49 @@
+# ------------------------------------------------------------------
+# Large files / datasets NOT stored in this repository
+# (each location keeps a README.md explaining how to request them)
+# ------------------------------------------------------------------
+
+# Wednesday – Maze training data (1.67 GB, over GitHub's 100 MB limit)
+Code/3 - Wednesday/6 - 245 - 430/1 - Maze Training/Maze.zip
+
+# Tuesday – Classroom Waste Detection dataset (147 MB, over GitHub's 100 MB limit)
+2 - Tuesday/4 - 1245-145/Classroom Waste Detection.zip
+
+# Wednesday – Seed Identification image datasets (~1.4 GB total)
+3 - Wednesday/2 - 930 - 1000/seed_training/*
+!3 - Wednesday/2 - 930 - 1000/seed_training/README.md
+3 - Wednesday/2 - 930 - 1000/seed_testing/*
+!3 - Wednesday/2 - 930 - 1000/seed_testing/README.md
+
+# Thursday – Plant classifier image dataset (~480 MB, 3,000+ images)
+Code/4 - Thursday/2 - 930 - 1000/Plant_dataset/*
+!Code/4 - Thursday/2 - 930 - 1000/Plant_dataset/README.md
+
+# ------------------------------------------------------------------
+# Python / Jupyter
+# ------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# ------------------------------------------------------------------
+# Office temporary / lock files (created while a file is open)
+# ------------------------------------------------------------------
+~$*
+*.tmp
+
+# ------------------------------------------------------------------
+# OS files
+# ------------------------------------------------------------------
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# ------------------------------------------------------------------
+# Editors
+# ------------------------------------------------------------------
+.vscode/
+.idea/
